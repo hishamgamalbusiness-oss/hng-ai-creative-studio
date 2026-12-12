@@ -1,0 +1,20 @@
+HNG PROJECT FILE REPAIR PATCH
+
+This patch restores the missing project galleries and their source assets for:
+- SOLE RESET
+- NARA GARDEN
+- NOIRÉ
+- OFFDAY
+
+It also restores the CARTLY page with a direct link to its mini brand guidelines PDF. CARTLY's PDF and image assets already exist in the repository at project-assets/cartly/.
+
+HOW TO APPLY USING GITHUB WEB:
+1. Extract this ZIP on your computer.
+2. Open the repository and choose Add file > Upload files.
+3. Drag the extracted assets/ folder and projects/ folder into the upload area.
+4. Keep the folder structure exactly as shown. Do not upload the ZIP itself.
+5. Commit directly to main. GitHub Pages will redeploy automatically.
+
+NOTES:
+- LUMERA has no separate project asset folder in the original portfolio ZIP; only its SVG cover mark is available. Its source media must be supplied separately if additional visuals are expected.
+- VELDANE and BRAMBLIGHT case-study PDFs and page galleries are already present in the repository under case-studies/. Their project pages link to those files.
