@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c7d7ff"/><stop offset="1" stop-color="#17233c"/></linearGradient>
+        <pattern id="p" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M0 48L48 0" stroke="#17233c" stroke-opacity=".12" stroke-width="1"/></pattern></defs>
+        <rect width="1400" height="1000" fill="url(#g)"/><rect width="1400" height="1000" fill="url(#p)"/>
+        <circle cx="1120" cy="210" r="270" fill="#c7d7ff" opacity=".22"/><circle cx="1120" cy="210" r="190" fill="none" stroke="#c7d7ff" stroke-opacity=".55" stroke-width="2"/>
+        <text x="100" y="170" fill="#c7d7ff" opacity=".75" font-family="Arial,sans-serif" font-size="25" letter-spacing="8">E-COMMERCE · APP CONCEPT · BRAND SYSTEM</text>
+        <text x="100" y="590" fill="#c7d7ff" font-family="Arial,sans-serif" font-size="100" font-weight="800" letter-spacing="-3">CARTLY</text>
+        <text x="105" y="665" fill="#c7d7ff" opacity=".85" font-family="Arial,sans-serif" font-size="34">Shopping, simplified.</text>
+        <path d="M100 760H1300" stroke="#c7d7ff" stroke-opacity=".35" stroke-width="2"/>
+        <text x="100" y="825" fill="#c7d7ff" opacity=".7" font-family="Arial,sans-serif" font-size="22" letter-spacing="5">HNG · SELECTED WORK</text>
+        </svg>
