@@ -1,25 +1,20 @@
-# HNG Portfolio Website
+# HNG | Hisham N Gamal AI Creative Studio
 
-A responsive, static HTML portfolio with a home page and 14 individual project pages.
+The portfolio homepage features the four flagship projects first: KARKABA, ONDELLA, VELDANE and BRAMBLIGHT.
 
-## Run locally
-Open `index.html` in a browser. No build tools or paid software are required.
+## Full media-rich website package
+The complete site build, project case studies, galleries, original PDFs and available video exports are packaged separately in the file delivered in ChatGPT: **HNG_AI_Creative_Studio_Portfolio_Complete.zip**.
 
-## Publish free
-The site is static and can be hosted on GitHub Pages at no cost:
-1. Sign in to GitHub and create a new public repository (for example `hng-portfolio`).
-2. Upload the contents of this folder (not the enclosing ZIP) to the repository root.
-3. In repository Settings → Pages, choose Deploy from a branch, select `main` and `/ (root)`, then Save.
-4. GitHub will provide the public website URL after deployment.
+## Publish the complete package
+1. Extract the ZIP.
+2. Copy the contents of its `hng_portfolio_site` folder into the root of this repository, preserving the folder structure.
+3. Commit and push to `main`.
+4. Open Settings → Pages and select **GitHub Actions** as the build and deployment source.
+5. The included workflow `.github/workflows/pages.yml` will publish the site on the next push to `main`.
 
-No domain purchase is required. A free `github.io` address is available. A custom domain is optional and costs extra, so do not buy one unless you want it.
+Expected URL: https://hishamgamalbusiness-oss.github.io/hng-ai-creative-studio/
 
-## Editing
-- Update project copy and descriptions in `script.js` and each `projects/<slug>/index.html`.
-- Replace artwork in `assets/` with final approved project imagery while keeping the filenames.
-- Email contact is currently `HISHAMGAMAL.BUSINESS@GMAIL.COM`.
+No paid hosting or custom domain is required.
 
-## Notes
-- This site is intentionally static: no subscriptions, paid plugins, databases or server costs.
-- Concept projects are disclosed as concepts. No fabricated sales, engagement or performance metrics are used.
-- Four full-package concept projects include source-based disclosures: VELDANE, ONDELLA, KARKABA and BRAMBLIGHT.
+## Asset integrity
+The full package embeds available source images and videos. Where the case-study PDFs documented video deliverables but the matching video exports were absent from the supplied source folders, the relevant project pages disclose that gap instead of showing unrelated footage.
